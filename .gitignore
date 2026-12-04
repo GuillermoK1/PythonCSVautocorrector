@@ -1,0 +1,7 @@
+# Real files never go into the repo
+import/
+export/
+
+# Python
+__pycache__/
+.venv/
